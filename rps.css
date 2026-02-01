@@ -1,0 +1,174 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+body {
+    background-color: beige;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 8vh;
+    background-color: black;
+    color: white;
+    line-height: 3.5rem;
+}
+
+.choices {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+
+img {
+    height: 12rem;
+    width: 18rem;
+    border-radius: 10%;
+    border: 1px solid black;
+}
+
+.choice {
+    height: 12rem;
+    width: 18rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover {
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.score-board {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    padding-top: 50px;
+    font-size: 4rem;
+    font-weight: bolder;
+    color: rgb(124, 18, 205);
+}
+
+#user-score,
+#computer-score {
+    font-size: 4rem;
+    color: black;
+}
+
+.msg-container {
+    padding-top: 60px;
+}
+
+#msg {
+    font-size: 2.3rem;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: cyan;
+    display: inline;
+    padding: 1.3rem;
+    border-radius: 1rem;
+    border: 1px;
+}
+
+/* ---------- TABLETS ---------- */
+@media (max-width: 768px) {
+
+    .choices {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .choices img {
+        width: 12rem;
+        height: 10rem;
+    }
+
+    .choice {
+        width: 12rem;
+        height: 10rem;
+    }
+
+    .score-board {
+        gap: 50px;
+        font-size: 3rem;
+    }
+
+    #user-score,
+    #computer-score {
+        font-size: 3rem;
+    }
+
+    #msg {
+        font-size: 1.3rem;
+    }
+}
+
+/* ---------- MOBILE PHONES ---------- */
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 1.4rem;
+        line-height: 2.2rem;
+        height: auto;
+        padding: 0.5rem;
+    }
+
+    .choices {
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 35px;
+    }
+
+    .choices img {
+        width: 11rem;
+        height: 7rem;
+    }
+
+    .choice {
+        width: 11rem;
+        height: 7rem;
+    }
+
+    .score-board {
+        gap: 65px;
+        padding-top: 40px;
+        font-size: 1.5rem;
+    }
+
+    #user-score,
+    #computer-score {
+        font-size: 1.7rem;
+    }
+
+    #msg {
+        font-size: 1.3rem;
+        padding: 0.9rem;
+    }
+}
+
+/* ---------- VERY SMALL PHONES ---------- */
+@media (max-width: 360px) {
+
+    .choices img {
+        width: 8rem;
+        height: 5.5rem;
+    }
+
+    .choice {
+        width: 8rem;
+        height: 5.5rem;
+    }
+
+    #msg {
+        font-size: 1rem;
+    }
+}
