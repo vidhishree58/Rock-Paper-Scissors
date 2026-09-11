@@ -2,22 +2,28 @@
     padding: 0;
     margin: 0;
     text-align: center;
+    box-sizing: border-box;
 }
 
 body {
     background-color: beige;
+    min-height: 100vh;
 }
 
+/* ---------- HEADING ---------- */
+
 h1 {
-    text-align: center;
     font-size: 2rem;
     font-weight: bolder;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    height: 8vh;
+    min-height: 8vh;
     background-color: black;
     color: white;
     line-height: 3.5rem;
+    padding: 0 10px;
 }
+
+/* ---------- CHOICES ---------- */
 
 .choices {
     display: flex;
@@ -40,12 +46,16 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: 0.2s;
 }
 
 .choice:hover {
     cursor: pointer;
     opacity: 0.5;
+    transform: scale(1.03);
 }
+
+/* ---------- SCORE BOARD ---------- */
 
 .score-board {
     display: flex;
@@ -53,19 +63,30 @@ img {
     justify-content: center;
     gap: 150px;
     padding-top: 50px;
-    font-size: 4rem;
+    font-size: 3rem;
     font-weight: bolder;
     color: rgb(124, 18, 205);
 }
 
 #user-score,
 #computer-score {
-    font-size: 4rem;
+    font-size: 3rem;
     color: black;
 }
 
+/* ---------- ROUND ---------- */
+
+.round {
+    padding-top: 25px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* ---------- MESSAGE ---------- */
+
 .msg-container {
-    padding-top: 60px;
+    padding-top: 40px;
 }
 
 #msg {
@@ -73,18 +94,48 @@ img {
     font-weight: bold;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: cyan;
-    display: inline;
+    display: inline-block;
     padding: 1.3rem;
     border-radius: 1rem;
-    border: 1px;
 }
 
+/* ---------- RESTART BUTTON ---------- */
+
+#restart-btn {
+    margin: 30px auto;
+    padding: 12px 28px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#restart-btn:hover {
+    background-color: rgb(124, 18, 205);
+    transform: scale(1.05);
+}
+
+#restart-btn:active {
+    transform: scale(0.95);
+}
+
+
 /* ---------- TABLETS ---------- */
+
 @media (max-width: 768px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
 
     .choices {
         gap: 20px;
         flex-wrap: wrap;
+        padding-top: 40px;
     }
 
     .choices img {
@@ -99,6 +150,7 @@ img {
 
     .score-board {
         gap: 50px;
+        padding-top: 40px;
         font-size: 3rem;
     }
 
@@ -107,25 +159,33 @@ img {
         font-size: 3rem;
     }
 
+    .round {
+        font-size: 1.3rem;
+    }
+
     #msg {
         font-size: 1.3rem;
+        padding: 1rem;
+        max-width: 90%;
     }
 }
 
+
 /* ---------- MOBILE PHONES ---------- */
+
 @media (max-width: 480px) {
 
     h1 {
         font-size: 1.4rem;
         line-height: 2.2rem;
-        height: auto;
+        min-height: auto;
         padding: 0.5rem;
     }
 
     .choices {
         flex-direction: column;
         gap: 20px;
-        padding-top: 35px;
+        padding-top: 30px;
     }
 
     .choices img {
@@ -140,7 +200,7 @@ img {
 
     .score-board {
         gap: 65px;
-        padding-top: 40px;
+        padding-top: 35px;
         font-size: 1.5rem;
     }
 
@@ -149,13 +209,31 @@ img {
         font-size: 1.7rem;
     }
 
+    .round {
+        padding-top: 20px;
+        font-size: 1.1rem;
+    }
+
+    .msg-container {
+        padding-top: 30px;
+    }
+
     #msg {
-        font-size: 1.3rem;
+        font-size: 1.1rem;
         padding: 0.9rem;
+        max-width: 95%;
+    }
+
+    #restart-btn {
+        font-size: 1rem;
+        padding: 10px 22px;
+        margin-top: 25px;
     }
 }
 
+
 /* ---------- VERY SMALL PHONES ---------- */
+
 @media (max-width: 360px) {
 
     .choices img {
@@ -168,7 +246,16 @@ img {
         height: 5.5rem;
     }
 
+    .score-board {
+        gap: 40px;
+    }
+
     #msg {
+        font-size: 0.95rem;
+        padding: 0.8rem;
+    }
+
+    .round {
         font-size: 1rem;
     }
 }
